@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+
+<StackPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+           stylesheets="@style.css" fx:controller="com.ta_orto_q.control.Control_Admin">
+   <children>
+      <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="567.0" prefWidth="600.0" StackPane.alignment="CENTER">
+         <children>
+            <Pane layoutX="19.0" layoutY="90.0" prefHeight="466.0" prefWidth="562.0">
+               <children>
+                  <Label layoutX="63.0" layoutY="11.0" text="Nama" />
+                  <Label layoutX="225.0" layoutY="13.0" text="No.Handphone" />
+                  <Label layoutX="427.0" layoutY="13.0" text="Alamat" />
+                  <TextField fx:id="txtNama" layoutX="24.0" layoutY="35.0" prefHeight="25.0" prefWidth="141.0" />
+                  <TextField fx:id="txtNoHp" layoutX="202.0" layoutY="35.0" prefHeight="25.0" prefWidth="141.0" />
+                  <TextField fx:id="txtAlamat" layoutX="378.0" layoutY="35.0" />
+                  <TableView fx:id="tblUser" layoutX="22.0" layoutY="228.0" onMouseClicked="#pilihData" prefHeight="176.0" prefWidth="519.0">
+                    <columns>
+                      <TableColumn fx:id="colNama" prefWidth="75.0" text="NAMA" />
+                      <TableColumn fx:id="colNoHp" prefWidth="75.0" text="NO.HP" />
+                       <TableColumn fx:id="colAlamat" prefWidth="75.0" text="ALAMAT" />
+                       <TableColumn fx:id="colTanggal" prefWidth="75.0" text="TANGGAL" />
+                       <TableColumn fx:id="colLayanan" prefWidth="75.0" text="LAYANAN" />
+                       <TableColumn fx:id="colStatus" prefWidth="75.0" text="STATUS" />
+                       <TableColumn fx:id="colNoAntrian" prefWidth="75.0" text="NO.ANTRI" />
+                    </columns>
+                  </TableView>
+                  <Button fx:id="btnCari" layoutX="487.0" layoutY="179.0" mnemonicParsing="false" onAction="#Cari" text="Cari" />
+                  <Label layoutX="241.0" layoutY="62.0" text="No Antrian" />
+                  <TextField fx:id="txtNoAntri" layoutX="204.0" layoutY="79.0" />
+                  <Button fx:id="btnKonfirmasi" layoutX="410.0" layoutY="418.0" mnemonicParsing="false" onAction="#Konfirmasi" text="Konfirmasi Kehadiran" />
+                  <Label layoutX="56.0" layoutY="62.0" text="Layanan" />
+                  <TextField fx:id="txtLayanan" layoutX="23.0" layoutY="79.0" prefHeight="25.0" prefWidth="141.0" />
+                  <Label layoutX="421.0" layoutY="63.0" text="Status" />
+                  <TextField fx:id="txtStatus" layoutX="379.0" layoutY="79.0" />
+                  <Separator layoutX="20.0" layoutY="113.0" prefHeight="0.0" prefWidth="519.0" />
+                  <Label layoutX="81.0" layoutY="125.0" text="Total Booking" />
+                  <Label layoutX="245.0" layoutY="125.0" text="Hadir" />
+                  <Label layoutX="402.0" layoutY="126.0" text="Tidak Hadir" />
+                  <Label fx:id="lblTotal" layoutX="110.0" layoutY="144.0" text="1" />
+                  <Label fx:id="lblHadir" layoutX="255.0" layoutY="144.0" text="1" />
+                  <Label fx:id="lblTidakHadir" layoutX="423.0" layoutY="146.0" text="1" />
+                  <Label layoutX="42.0" layoutY="172.0" text="Tanggal Booking" />
+                  <Label layoutX="265.0" layoutY="182.0" text="Cari Pasien" />
+                  <DatePicker fx:id="dtpTanggal" layoutX="31.0" layoutY="191.0" onAction="#filterTanggal" />
+                  <TextField fx:id="txtCari" layoutX="328.0" layoutY="179.0" onAction="#Cari" />
+                  <Button fx:id="btnBatal" layoutX="336.0" layoutY="418.0" mnemonicParsing="false" onAction="#Reset" text="Batal" />
+                  <Button fx:id="btnLogout" layoutX="30.0" layoutY="418.0" mnemonicParsing="false" onAction="#logout" text="Logout" />
+               </children>
+            </Pane>
+            <Label layoutX="196.0" layoutY="39.0" text="Dashboard Admin">
+               <font>
+                  <Font name="Arial Bold Italic" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+           stylesheets="@style.css" fx:controller="com.ta_orto_q.control.Control_User">
+   <children>
+      <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="900.0" StackPane.alignment="CENTER">
+         <children>
+            <Label alignment="CENTER" layoutX="329.0" layoutY="32.0" text="Dashboard User">
+               <font>
+                  <Font name="Arial Bold" size="24.0" />
+               </font>
+            </Label>
+            <Pane layoutX="195.0" layoutY="88.0" prefHeight="305.0" prefWidth="524.0">
+               <children>
+                  <Label layoutX="114.0" layoutY="9.0" text="Masukkan data diri anda untuk penanganan selanjutnya">
+                     <font>
+                        <Font name="Arial Bold Italic" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="20.0" layoutY="56.0" text="Nama" />
+                  <Label layoutX="16.0" layoutY="112.0" text="No.Handphone" />
+                  <Label layoutX="17.0" layoutY="177.0" text="Alamat" />
+                  <Label layoutX="254.0" layoutY="56.0" text="Tanggal" />
+                  <Label layoutX="254.0" layoutY="73.0" text="Pilih tanggal untuk konsultasi">
+                     <font>
+                        <Font size="10.0" />
+                     </font>
+                  </Label>
+                  <DatePicker fx:id="dtpTanggal" layoutX="247.0" layoutY="91.0" />
+                  <Label layoutX="248.0" layoutY="137.0" text="Layanan" />
+                  <ComboBox fx:id="cbxLayanan" layoutX="248.0" layoutY="165.0" prefWidth="150.0" />
+                  <TextField fx:id="txtNama" layoutX="16.0" layoutY="76.0" />
+                  <TextField fx:id="txtNoHp" layoutX="16.0" layoutY="142.0" />
+                  <TextField fx:id="txtAlamat" layoutX="16.0" layoutY="204.0" />
+                  <Separator layoutX="21.0" layoutY="28.0" prefHeight="0.0" prefWidth="487.0" />
+                  <Button fx:id="btnBooking" layoutX="248.0" layoutY="217.0" mnemonicParsing="false" onAction="#Booking" text="Booking Tanggal" />
+                  <Button fx:id="btnBatal" layoutX="408.0" layoutY="217.0" mnemonicParsing="false" onAction="#Batal" text="Batal" />
+                  <Button fx:id="btnLihatDaftar" layoutX="321.0" layoutY="264.0" mnemonicParsing="false" onAction="#lihatDaftarUser" prefHeight="27.0" prefWidth="118.0" text="Lihat Daftar User" />
+                  <Button fx:id="btnLogout" layoutX="458.0" layoutY="48.0" mnemonicParsing="false" onAction="#logout" text="Logout" />
+               </children>
+            </Pane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

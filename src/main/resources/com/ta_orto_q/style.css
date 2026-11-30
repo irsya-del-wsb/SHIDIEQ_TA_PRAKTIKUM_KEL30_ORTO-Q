@@ -1,0 +1,67 @@
+/* Background seluruh halaman */
+.root {
+    -fx-background-color: #F0F5FA;
+}
+
+/* Warna tulisan */
+.label {
+    -fx-text-fill: #254B73;
+}
+
+/* Button */
+.button {
+    -fx-background-color: #254B73;
+    -fx-text-fill: white;
+}
+
+/* Button ketika terkena cursor */
+.button:hover {
+    -fx-background-color: #386A99;
+}
+/* Button Logout */
+#btnLogout {
+    -fx-background-color: #DC3545;
+    -fx-text-fill: white;
+}
+
+#btnLogout:hover {
+    -fx-background-color: #B02A37;
+}
+
+/* Button Batal */
+#btnBatal {
+    -fx-background-color: #FFC107;
+    -fx-text-fill: #333333;
+}
+
+#btnBatal:hover {
+    -fx-background-color: #E0A800;
+}
+
+/* TextField dan PasswordField */
+.text-field, .password-field {
+    -fx-background-color: white;
+    -fx-border-color: #A9BED3;
+}
+
+/* ComboBox dan DatePicker */
+.combo-box, .date-picker {
+    -fx-background-color: #D8E7F5;
+}
+
+/* TableView */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #A9BED3;
+}
+
+/* Header TableView */
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #D8E7F5;
+}
+
+/* ScrollPane */
+.scroll-pane, .scroll-pane .viewport {
+    -fx-background-color: #F0F5FA;
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+
+<StackPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" stylesheets="@style.css" fx:controller="com.ta_orto_q.control.Control_Login">
+   <children>
+      <AnchorPane fx:id="btnLogin" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="900.0">
+         <children>
+            <Label layoutX="359.0" layoutY="53.0" text="ORTHO--Q" textAlignment="CENTER">
+               <font>
+                  <Font name="Arial Bold" size="36.0" />
+               </font>
+            </Label>
+            <Label layoutX="352.0" layoutY="102.0" text="Sistem Pelayanan Pasien Orthodentis" />
+            <Pane layoutX="271.0" layoutY="140.0" prefHeight="267.0" prefWidth="377.0">
+               <children>
+                  <Label layoutX="163.0" layoutY="14.0" text="LOGIN">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="14.0" layoutY="55.0" text="Username">
+                     <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="14.0" layoutY="134.0" text="Password">
+                     <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="txtUsn" layoutX="14.0" layoutY="88.0" prefHeight="25.0" prefWidth="341.0" />
+                  <PasswordField fx:id="txtPwd" layoutX="14.0" layoutY="168.0" prefHeight="25.0" prefWidth="341.0" />
+                  <Button fx:id="btnLog" layoutX="150.0" layoutY="221.0" mnemonicParsing="false" onAction="#login" text="LOGIN">
+                     <font>
+                        <Font name="Arial Black" size="14.0" />
+                     </font>
+                  </Button>
+               </children>
+            </Pane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>
